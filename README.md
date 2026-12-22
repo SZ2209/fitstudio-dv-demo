@@ -21,6 +21,8 @@ Otvorite http://localhost:3000. Opcija --legacy-peer-deps zaobilazi nesklad dekl
 - U članarinama prazna cijena koristi paket, a nula označava besplatno članstvo. Dug je razlika između trenutačne cijene aktivne članarine i gotovinskih uplata u tekućem kalendarskom mjesecu. Uplate ostaju u povijesti. Dug se ne prenosi u sljedeći mjesec.
 - Svi prikazi dijele React stanje i koriste URL oznake iza #. Preglednik čuva podatke u localStorage pod ključem fit-dv-1. Koristite jednu karticu. Podaci se ne sinkroniziraju između uređaja. Uloge služe demonstraciji i ne štite podatke. Koristite isključivo izmišljene podatke.
 - Domagoj u Postavkama može vratiti 100 početnih klijenata. Time se brišu lokalne izmjene.
+- 
+<img width="3836" height="1793" alt="image" src="https://github.com/user-attachments/assets/05b8a451-aafb-4942-af6e-07609b4589a1" />
 
 ## Provjere i produkcija
 
