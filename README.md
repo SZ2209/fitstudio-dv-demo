@@ -7,11 +7,11 @@ Lokalna demonstracija na hrvatskom jeziku. Koristi Next.js App Router, React, Ty
 U raspakiranoj mapi otvorite terminal. Koristite Node.js 24 LTS ili noviji s npm-om.
 
 ```sh
-npm ci --legacy-peer-deps
+npm ci
 npm run dev
 ```
 
-Otvorite http://localhost:3000. Opcija --legacy-peer-deps zaobilazi nesklad deklariranih verzija ESLint dodataka iz predloška.
+Otvorite http://localhost:3000/fitstudio-dv-demo/. Postavka legacy-peer-deps u .npmrc zaobilazi nesklad deklariranih verzija ESLint dodataka iz predloška.
 
 ## Rad s aplikacijom
 
@@ -31,7 +31,12 @@ npx tsc --noEmit
 npm run lint
 node --experimental-strip-types demo.test.mjs
 npm run build
-npm start
 ```
 
 Turbopack treba dopuštenu lokalnu komunikaciju između procesa za obradu Tailwind CSS-a.
+
+## GitHub Pages
+
+U repozitoriju SZ2209/fitstudio-dv-demo pod Settings → Pages → Build and deployment odaberite GitHub Actions kao Source. Svaki push na main pokreće .github/workflows/deploy.yml. Nakon uspješne izgradnje workflow objavljuje sadržaj mape out na https://sz2209.github.io/fitstudio-dv-demo/. Za lokalni razvoj koristite npm run dev jer next start ne podržava statički export.
+
+Demo podaci u localStorage ostaju odvojeni za localhost i sz2209.github.io.
